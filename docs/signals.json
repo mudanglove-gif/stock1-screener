@@ -1941,7 +1941,7 @@
         "confidence": "보통",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-01T09:01:09.528646+09:00",
+          "checked_at": "2026-12-02T17:53:19.565007+09:00",
           "price": null,
           "change_pct": null,
           "volume": null,
@@ -1989,7 +1989,7 @@
         "confidence": "약한",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-01T09:01:10.176964+09:00",
+          "checked_at": "2026-12-02T17:53:20.046769+09:00",
           "price": null,
           "change_pct": null,
           "volume": null,
@@ -2039,7 +2039,7 @@
         "confidence": "강한",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-01T09:01:10.824440+09:00",
+          "checked_at": "2026-12-02T17:53:20.528345+09:00",
           "price": null,
           "change_pct": null,
           "volume": null,
@@ -2087,11 +2087,11 @@
         "confidence": "보통",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-01T09:01:11.479609+09:00",
-          "price": 184400,
-          "change_pct": 3.6,
+          "checked_at": "2026-12-02T17:53:21.009004+09:00",
+          "price": 184800,
+          "change_pct": 0.0,
           "volume": null,
-          "badge": "after_hours_momentum",
+          "badge": null,
           "disqualified": false,
           "disqualify_reason": null
         },
@@ -2135,9 +2135,9 @@
         "confidence": "보통",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-01T09:01:12.127875+09:00",
-          "price": 219500,
-          "change_pct": 0.9,
+          "checked_at": "2026-12-02T17:53:21.493565+09:00",
+          "price": 221000,
+          "change_pct": 0.67,
           "volume": null,
           "badge": null,
           "disqualified": false,
@@ -2159,7 +2159,7 @@
         }
       }
     ],
-    "after_market_checked_at": "2026-12-01T09:01:12.127893+09:00",
+    "after_market_checked_at": "2026-12-02T17:53:21.493586+09:00",
     "after_market_status": "partial",
     "morning_check": {
       "checked_at": "2026-12-01T21:18:37.512076+09:00",
