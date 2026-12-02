@@ -2162,12 +2162,12 @@
     "after_market_checked_at": "2026-12-02T17:53:21.493586+09:00",
     "after_market_status": "partial",
     "morning_check": {
-      "checked_at": "2026-12-01T21:18:37.512076+09:00",
+      "checked_at": "2026-12-03T03:33:25.894294+09:00",
       "verdict": "optimistic",
-      "total_score": 78,
+      "total_score": 74,
       "score_breakdown": {
-        "us_market": 21,
-        "vix": 7,
+        "us_market": 12,
+        "vix": 12,
         "korea_leading": 30,
         "fx": 5,
         "events": 15
@@ -2177,11 +2177,11 @@
       "override_reasons": [],
       "verdict_reason": "낙관",
       "details": {
-        "sp500_change_pct": 0.65,
-        "nasdaq_change_pct": 1.45,
-        "vix_close": 23.81,
-        "vix_change": -2.99,
-        "kpi200_change_pct": 1.3,
+        "sp500_change_pct": 0,
+        "nasdaq_change_pct": 0,
+        "vix_close": 19.26,
+        "vix_change": -2.7,
+        "kpi200_change_pct": 1.31,
         "usd_krw": 0,
         "usd_krw_change": 0,
         "events": []
