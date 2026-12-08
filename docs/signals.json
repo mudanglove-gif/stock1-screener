@@ -1930,10 +1930,10 @@
         "entry_guide": {
           "timing": "09:00~09:30",
           "entry": 8210,
-          "stop_loss": 7291,
-          "target": 9128,
+          "stop_loss": 7242,
+          "target": 9177,
           "risk_reward": "1:1.0",
-          "atr14": 612.2
+          "atr14": 645.0
         },
         "swing_signals": [
           "dual_momentum"
@@ -1955,12 +1955,12 @@
           "tp_multiplier": 1.5,
           "method": "individual",
           "reason": "검증 통과",
-          "backtest_win_rate": 0.852,
-          "backtest_pf": 6.63,
-          "backtest_trade_count": 27,
-          "wf_win_rate": 1.0,
-          "wf_pf": 999,
-          "score": 66.5,
+          "backtest_win_rate": 0.821,
+          "backtest_pf": 4.23,
+          "backtest_trade_count": 28,
+          "wf_win_rate": 0.833,
+          "wf_pf": 4.29,
+          "score": 65.9,
           "minute_validation": null
         }
       },
@@ -1978,10 +1978,10 @@
         "entry_guide": {
           "timing": "09:00~09:30",
           "entry": 31550,
-          "stop_loss": 27490,
-          "target": 35609,
+          "stop_loss": 27428,
+          "target": 35671,
           "risk_reward": "1:1.0",
-          "atr14": 3123.0
+          "atr14": 3170.5
         },
         "swing_signals": [
           "dual_momentum"
@@ -2008,7 +2008,7 @@
           "backtest_trade_count": 34,
           "wf_win_rate": 0.615,
           "wf_pf": 1.68,
-          "score": 67.0,
+          "score": 67.1,
           "minute_validation": null
         }
       }
@@ -2028,10 +2028,10 @@
         "entry_guide": {
           "timing": "09:30~10:00",
           "entry": 4150,
-          "stop_loss": 3360,
-          "target": 4939,
+          "stop_loss": 3358,
+          "target": 4941,
           "risk_reward": "1:1.0",
-          "atr14": 564.0
+          "atr14": 565.5
         },
         "swing_signals": [
           "dual_momentum"
@@ -2076,10 +2076,10 @@
         "entry_guide": {
           "timing": "09:30~10:00",
           "entry": 116600,
-          "stop_loss": 88107,
-          "target": 145092,
+          "stop_loss": 86380,
+          "target": 146819,
           "risk_reward": "1:1.0",
-          "atr14": 21917.5
+          "atr14": 23246.1
         },
         "swing_signals": [
           "dual_momentum"
@@ -2106,7 +2106,7 @@
           "backtest_trade_count": 44,
           "wf_win_rate": 0.875,
           "wf_pf": 9.7,
-          "score": 67.4,
+          "score": 67.6,
           "minute_validation": null
         }
       },
@@ -2124,10 +2124,10 @@
         "entry_guide": {
           "timing": "09:30~10:00",
           "entry": 206500,
-          "stop_loss": 197263,
-          "target": 215736,
+          "stop_loss": 196892,
+          "target": 216107,
           "risk_reward": "1:1.0",
-          "atr14": 7104.9
+          "atr14": 7390.6
         },
         "swing_signals": [
           "dual_momentum"
@@ -2154,7 +2154,7 @@
           "backtest_trade_count": 39,
           "wf_win_rate": 0.667,
           "wf_pf": 3.63,
-          "score": 63.4,
+          "score": 63.5,
           "minute_validation": null
         }
       }
