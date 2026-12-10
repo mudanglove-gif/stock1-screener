@@ -1941,7 +1941,7 @@
         "confidence": "보통",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-09T07:19:39.504876+09:00",
+          "checked_at": "2026-12-10T10:26:26.127941+09:00",
           "price": null,
           "change_pct": null,
           "volume": null,
@@ -1989,7 +1989,7 @@
         "confidence": "약한",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-09T07:19:40.156200+09:00",
+          "checked_at": "2026-12-10T10:26:26.830647+09:00",
           "price": null,
           "change_pct": null,
           "volume": null,
@@ -2039,7 +2039,7 @@
         "confidence": "강한",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-09T07:19:40.670674+09:00",
+          "checked_at": "2026-12-10T10:26:27.545345+09:00",
           "price": null,
           "change_pct": null,
           "volume": null,
@@ -2087,8 +2087,8 @@
         "confidence": "보통",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-09T07:19:41.342614+09:00",
-          "price": 199000,
+          "checked_at": "2026-12-10T10:26:28.270021+09:00",
+          "price": 193300,
           "change_pct": 0.0,
           "volume": null,
           "badge": null,
@@ -2135,8 +2135,8 @@
         "confidence": "보통",
         "attention_flag": false,
         "after_market": {
-          "checked_at": "2026-12-09T07:19:42.013088+09:00",
-          "price": 219500,
+          "checked_at": "2026-12-10T10:26:29.004330+09:00",
+          "price": 222000,
           "change_pct": 0.0,
           "volume": null,
           "badge": null,
@@ -2159,7 +2159,7 @@
         }
       }
     ],
-    "after_market_checked_at": "2026-12-09T07:19:42.013109+09:00",
+    "after_market_checked_at": "2026-12-10T10:26:29.004347+09:00",
     "after_market_status": "partial",
     "morning_check": {
       "checked_at": "2026-12-09T17:00:02.519163+09:00",
