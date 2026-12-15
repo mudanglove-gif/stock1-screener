@@ -2162,12 +2162,12 @@
     "after_market_checked_at": "2026-12-15T17:33:20.186566+09:00",
     "after_market_status": "partial",
     "morning_check": {
-      "checked_at": "2026-12-14T20:01:06.213475+09:00",
+      "checked_at": "2026-12-16T02:04:03.519437+09:00",
       "verdict": "normal",
-      "total_score": 55,
+      "total_score": 62,
       "score_breakdown": {
         "us_market": 13,
-        "vix": 0,
+        "vix": 7,
         "korea_leading": 22,
         "fx": 5,
         "events": 15
@@ -2177,11 +2177,11 @@
       "override_reasons": [],
       "verdict_reason": "보통 — 사용자 승인 필요",
       "details": {
-        "sp500_change_pct": 0.28,
-        "nasdaq_change_pct": 1.09,
-        "vix_close": 26.23,
-        "vix_change": 5.5,
-        "kpi200_change_pct": 1.19,
+        "sp500_change_pct": -0.44,
+        "nasdaq_change_pct": 0.2,
+        "vix_close": 24.61,
+        "vix_change": 1.36,
+        "kpi200_change_pct": 2.49,
         "usd_krw": 0,
         "usd_krw_change": 0,
         "events": []
