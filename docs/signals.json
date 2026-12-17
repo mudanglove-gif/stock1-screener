@@ -1930,10 +1930,10 @@
         "entry_guide": {
           "timing": "09:00~09:30",
           "entry": 8210,
-          "stop_loss": 7141,
-          "target": 9278,
+          "stop_loss": 7210,
+          "target": 9209,
           "risk_reward": "1:1.0",
-          "atr14": 712.3
+          "atr14": 666.3
         },
         "swing_signals": [
           "dual_momentum"
@@ -1950,17 +1950,17 @@
           "disqualify_reason": null
         },
         "optimized_params": {
-          "atr_period": 7,
+          "atr_period": 14,
           "sl_multiplier": 1.5,
           "tp_multiplier": 1.5,
           "method": "individual",
           "reason": "검증 통과",
-          "backtest_win_rate": 0.821,
-          "backtest_pf": 4.28,
-          "backtest_trade_count": 28,
-          "wf_win_rate": 0.857,
-          "wf_pf": 5.07,
-          "score": 66.1,
+          "backtest_win_rate": 0.793,
+          "backtest_pf": 3.11,
+          "backtest_trade_count": 29,
+          "wf_win_rate": 0.8,
+          "wf_pf": 2.74,
+          "score": 65.7,
           "minute_validation": null
         }
       },
@@ -1978,10 +1978,10 @@
         "entry_guide": {
           "timing": "09:00~09:30",
           "entry": 31550,
-          "stop_loss": 27047,
-          "target": 36052,
+          "stop_loss": 27337,
+          "target": 35762,
           "risk_reward": "1:1.0",
-          "atr14": 3001.4
+          "atr14": 2808.3
         },
         "swing_signals": [
           "dual_momentum"
@@ -2004,11 +2004,11 @@
           "method": "individual",
           "reason": "검증 통과",
           "backtest_win_rate": 0.913,
-          "backtest_pf": 10.93,
+          "backtest_pf": 10.99,
           "backtest_trade_count": 23,
           "wf_win_rate": 0.75,
           "wf_pf": 2.3,
-          "score": 66.9,
+          "score": 67.1,
           "minute_validation": null
         }
       }
@@ -2028,10 +2028,10 @@
         "entry_guide": {
           "timing": "09:30~10:00",
           "entry": 4150,
-          "stop_loss": 3492,
-          "target": 4807,
+          "stop_loss": 3506,
+          "target": 4793,
           "risk_reward": "1:1.0",
-          "atr14": 505.4
+          "atr14": 495.4
         },
         "swing_signals": [
           "dual_momentum"
@@ -2054,10 +2054,10 @@
           "method": "individual",
           "reason": "검증 통과",
           "backtest_win_rate": 0.833,
-          "backtest_pf": 5.79,
+          "backtest_pf": 5.78,
           "backtest_trade_count": 36,
-          "wf_win_rate": 0.889,
-          "wf_pf": 10.74,
+          "wf_win_rate": 1.0,
+          "wf_pf": 999,
           "score": 69.8,
           "minute_validation": null
         }
@@ -2076,10 +2076,10 @@
         "entry_guide": {
           "timing": "09:30~10:00",
           "entry": 116600,
-          "stop_loss": 69530,
-          "target": 163669,
+          "stop_loss": 61954,
+          "target": 171245,
           "risk_reward": "1:1.0",
-          "atr14": 36207.1
+          "atr14": 42034.7
         },
         "swing_signals": [
           "dual_momentum"
@@ -2101,12 +2101,12 @@
           "tp_multiplier": 1.3,
           "method": "individual",
           "reason": "검증 통과",
-          "backtest_win_rate": 0.756,
-          "backtest_pf": 3.79,
-          "backtest_trade_count": 45,
-          "wf_win_rate": 0.786,
-          "wf_pf": 5.04,
-          "score": 68.2,
+          "backtest_win_rate": 0.761,
+          "backtest_pf": 4.09,
+          "backtest_trade_count": 46,
+          "wf_win_rate": 0.8,
+          "wf_pf": 5.62,
+          "score": 68.7,
           "minute_validation": null
         }
       },
@@ -2124,10 +2124,10 @@
         "entry_guide": {
           "timing": "09:30~10:00",
           "entry": 206500,
-          "stop_loss": 195475,
-          "target": 217524,
+          "stop_loss": 195746,
+          "target": 217253,
           "risk_reward": "1:1.0",
-          "atr14": 7874.8
+          "atr14": 7681.0
         },
         "swing_signals": [
           "dual_momentum"
