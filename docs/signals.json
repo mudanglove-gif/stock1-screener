@@ -1930,10 +1930,10 @@
         "entry_guide": {
           "timing": "09:00~09:30",
           "entry": 8210,
-          "stop_loss": 7430,
-          "target": 8989,
+          "stop_loss": 7500,
+          "target": 8919,
           "risk_reward": "1:1.0",
-          "atr14": 519.9
+          "atr14": 472.8
         },
         "swing_signals": [
           "dual_momentum"
@@ -1978,10 +1978,10 @@
         "entry_guide": {
           "timing": "09:00~09:30",
           "entry": 31550,
-          "stop_loss": 28219,
-          "target": 34880,
+          "stop_loss": 28309,
+          "target": 34790,
           "risk_reward": "1:1.0",
-          "atr14": 2220.0
+          "atr14": 2160.0
         },
         "swing_signals": [
           "dual_momentum"
@@ -2008,7 +2008,7 @@
           "backtest_trade_count": 22,
           "wf_win_rate": 0.667,
           "wf_pf": 1.75,
-          "score": 65.7,
+          "score": 65.8,
           "minute_validation": null
         }
       }
@@ -2028,10 +2028,10 @@
         "entry_guide": {
           "timing": "09:30~10:00",
           "entry": 4150,
-          "stop_loss": 3377,
-          "target": 4922,
+          "stop_loss": 3360,
+          "target": 4939,
           "risk_reward": "1:1.0",
-          "atr14": 594.1
+          "atr14": 607.7
         },
         "swing_signals": [
           "dual_momentum"
@@ -2058,7 +2058,7 @@
           "backtest_trade_count": 37,
           "wf_win_rate": 0.889,
           "wf_pf": 9.28,
-          "score": 69.7,
+          "score": 69.9,
           "minute_validation": null
         }
       },
@@ -2076,10 +2076,10 @@
         "entry_guide": {
           "timing": "09:30~10:00",
           "entry": 116600,
-          "stop_loss": 54318,
-          "target": 178881,
+          "stop_loss": 49658,
+          "target": 183541,
           "risk_reward": "1:1.0",
-          "atr14": 47909.1
+          "atr14": 51493.6
         },
         "swing_signals": [
           "dual_momentum"
@@ -2106,7 +2106,7 @@
           "backtest_trade_count": 47,
           "wf_win_rate": 0.812,
           "wf_pf": 5.8,
-          "score": 69.7,
+          "score": 69.5,
           "minute_validation": null
         }
       },
@@ -2124,10 +2124,10 @@
         "entry_guide": {
           "timing": "09:30~10:00",
           "entry": 206500,
-          "stop_loss": 196115,
-          "target": 216884,
+          "stop_loss": 196439,
+          "target": 216560,
           "risk_reward": "1:1.0",
-          "atr14": 7988.0
+          "atr14": 7739.2
         },
         "swing_signals": [
           "dual_momentum"
