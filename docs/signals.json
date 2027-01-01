@@ -1978,10 +1978,10 @@
         "entry_guide": {
           "timing": "09:00~09:30",
           "entry": 31550,
-          "stop_loss": 28195,
-          "target": 34904,
+          "stop_loss": 28199,
+          "target": 34900,
           "risk_reward": "1:1.0",
-          "atr14": 2580.0
+          "atr14": 2577.7
         },
         "swing_signals": [
           "dual_momentum"
@@ -2004,7 +2004,7 @@
           "method": "individual",
           "reason": "검증 통과",
           "backtest_win_rate": 0.774,
-          "backtest_pf": 3.8,
+          "backtest_pf": 3.81,
           "backtest_trade_count": 31,
           "wf_win_rate": 0.545,
           "wf_pf": 1.26,
@@ -2150,7 +2150,7 @@
           "method": "individual",
           "reason": "검증 통과",
           "backtest_win_rate": 0.7,
-          "backtest_pf": 3.05,
+          "backtest_pf": 3.04,
           "backtest_trade_count": 30,
           "wf_win_rate": 0.625,
           "wf_pf": 2.06,
